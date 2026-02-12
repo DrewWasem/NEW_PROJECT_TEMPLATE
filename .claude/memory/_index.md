@@ -48,3 +48,5 @@ Each memory entry follows this structure:
 4. **Verify writes** — Confirm files were actually created/updated
 5. **No secrets** — Never store credentials or API keys
 6. **Reference, don't copy** — Point to file paths instead of duplicating code
+| research/ | Codebase research documents (from /research) | — |
+| plans/ | Implementation plans (from /create-plan) | — |
